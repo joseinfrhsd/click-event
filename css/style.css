@@ -1,0 +1,19 @@
+
+.container-fluid {
+    height:100vh;
+    background: #803597;
+    background: linear-gradient(90deg, rgb(240, 137, 240) 0%, rgb(194, 14, 149));
+    font-family: "Edu NSW ACT Cursive", cursive;
+}
+
+.row {
+    min-height: 200px;
+    align-items: center;
+    text-align: center;
+}
+
+#text {
+    font-size: 9rem;
+    color:#fff;
+    text-shadow:2px 5px 5rem #57183f;
+}
